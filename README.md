@@ -14,9 +14,7 @@ Backend Developer | Python / Django / Django REST Framework
 <a href="mailto:mrzjkb1375@gmail.com">
   <img src="https://img.shields.io/badge/Email-mrzjkb1375%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-<a href="http://zarepy.ir">
-  <img src="https://img.shields.io/badge/Portfolio-zarepy.ir-111111?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
+
 <a href="https://github.com/cloner7575">
   <img src="https://img.shields.io/badge/GitHub-cloner7575-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
