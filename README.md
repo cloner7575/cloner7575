@@ -1,786 +1,309 @@
+<!--
+  Profile README • Mohammad Reza Zare (@cloner7575)
+  Custom visual assets are in assets/ and must be committed with this README.
+-->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=210&section=header&text=Mohammad%20Reza%20Zare&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Backend%20Developer%20%E2%80%A2%20Python%20%E2%80%A2%20Django%20%E2%80%A2%20DRF&descAlignY=60&descSize=18" width="100%" />
+<img src="./assets/profile-hero.svg" width="100%" alt="Mohammad Reza Zare — Backend Engineer | Python, Django, System Design, AI Integration" />
 
-👋 سلام، من محمدرضا زارع هستم
+<br />
 
-Backend Developer | Python / Django / Django REST Framework
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-zarepy.ir-163642?style=for-the-badge&logo=googlechrome&logoColor=A7F3D0&labelColor=0B1926)](https://zarepy.ir)
+[![Dev2Dev](https://img.shields.io/badge/DEV2DEV-dev2dev.ir-163642?style=for-the-badge&logo=codefactor&logoColor=A7F3D0&labelColor=0B1926)](https://dev2dev.ir)
+[![Email](https://img.shields.io/badge/EMAIL-Let's_Talk-163642?style=for-the-badge&logo=gmail&logoColor=A7F3D0&labelColor=0B1926)](mailto:mrzjkb1375@gmail.com)
 
-<p>
-تمرکزم روی ساخت بک‌اندهایی است که فقط در Happy Path کار نکنند؛<br>
-بلکه در برابر concurrency، retry، timeout، duplicate request و failure هم رفتار قابل‌پیش‌بینی داشته باشند.
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&pause=1600&color=35AFA1&center=true&vCenter=true&width=580&lines=Backend+Engineer+%2F+Python+%26+Django;Building+reliable+APIs+and+business+workflows;Designing+for+failure%2C+not+just+success" alt="Backend Engineer | Reliable APIs and business workflows" />
 
-<a href="mailto:mrzjkb1375@gmail.com">
-  <img src="https://img.shields.io/badge/Email-mrzjkb1375%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://github.com/cloner7575">
-  <img src="https://img.shields.io/badge/GitHub-cloner7575-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+**Python & Django Backend Developer · Based in Iran**
 
 </div>
 
-🧠 درباره من
+## About me · در یک نگاه
 
-من توسعه‌دهنده بک‌اند با بیش از ۳.۵ سال سابقه حرفه‌ای هستم و بخش عمده تجربه‌ام روی
-Python، Django و Django REST Framework متمرکز است.
+I'm **Mohammad Reza Zare**, a backend developer with **3.5+ years of professional experience**, building APIs, business platforms, and integrations where consistency, maintainability, and predictable behavior matter.
 
-در پروژه‌های جدیدم تلاش می‌کنم business logic را از Viewها جدا نگه دارم و از ساختارهایی مثل
-Service Layer، Selector، Provider / Strategy و State-based Workflow استفاده کنم.
+Currently, I work on insurance technology at **Hafez Insurance / Bimtec** and I also build and explore e-commerce, AI-powered applications, automation, and full-stack product development.
 
-بیشترین تجربه عملی من در این حوزه‌هاست:
+<div dir="rtl">
 
-طراحی و توسعه REST API
+من محمدرضا زارع هستم؛ توسعه‌دهنده‌ی بک‌اند با تمرکز بر Python و Django. برای من یک API خوب فقط APIای نیست که پاسخ موفق بدهد؛ بلکه باید هنگام خطا، درخواست تکراری، پردازش هم‌زمان و اختلال سرویس‌های خارجی نیز قابل پیش‌بینی باشد. در کنار بک‌اند، مسیر توسعه‌ی Full-Stack و ساخت محصولات مبتنی بر هوش مصنوعی را دنبال می‌کنم.
 
-یکپارچه‌سازی با سرویس‌های ثالث و Vendor APIها
+</div>
 
-احراز هویت با JWT / OTP
+<div align="center">
 
-پردازش‌های asynchronous با Celery
+| Experience | Current domain | Engineering focus |
+| :---: | :---: | :---: |
+| **3.5+ years** | **InsurTech** | **Reliable backends** |
+| Professional development | Hafez Insurance / Bimtec | APIs · Data · Async workflows |
 
-کار با PostgreSQL / Redis
+</div>
 
-طراحی Payment و Callback Flow
+## Engineering DNA
 
-مدیریت transaction و concurrency
-
-طراحی سیستم‌های فروشگاهی، رزرو، CRM و B2B
-
-تست، CI و code quality
-
-Dockerized deployment و production debugging
-
-🔥 چیزی که در کدهای من واقعاً دیده می‌شود
+<img src="./assets/engineering-flow.svg" width="100%" alt="A failure-aware architecture: API, service, transactional data, async execution and provider integrations, with operational visibility across all layers." />
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-⚙️ Backend Architecture
+### Architecture & API design
 
-Service Layer
-
-Selector Pattern
-
-Provider / Strategy Pattern
-
-Domain-oriented modules
-
-Explicit state transitions
-
-Modular Django apps
-
-API contracts
-
-Structured error handling
+- Modular Django applications
+- Service Layer & Selector patterns
+- Provider / Strategy abstractions
+- Explicit state transitions
+- REST API contracts & versioning
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-🛡 Reliability
+### Reliability & consistency
 
-transaction.atomic
-
-select_for_update
-
-Idempotency keys
-
-Retry / timeout handling
-
-OTP throttling
-
-Payment verification
-
-Inventory reservation
-
-Background workflows
+- Transactions & row-level locking
+- Idempotent payment and callback flows
+- Retry, timeout & failure handling
+- Inventory reservation
+- OTP throttling & authentication
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-🗄 Data & Performance
+### Data & performance
 
-PostgreSQL
-
-Redis
-
-Query optimization
-
-select_related
-
-prefetch_related
-
-Subquery
-
-OuterRef
-
-Pagination / filtering
+- PostgreSQL & Redis
+- ORM query optimization
+- Indexes, pagination & filtering
+- Async processing with Celery
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-🧪 Quality & Delivery
+### Delivery & quality
 
-pytest / pytest-django
-
-Coverage
-
-Ruff
-
-Black
-
-pre-commit
-
-GitHub Actions
-
-Docker
-
-Gunicorn / Nginx
+- pytest / pytest-django
+- Ruff, Black & pre-commit
+- Docker & GitHub Actions
+- Production debugging & structured logs
 
 </td>
 </tr>
 </table>
 
-🛠 Tech Stack
+## Tech stack
 
-Backend
+<div align="center">
 
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"/>
-<img src="https://img.shields.io/badge/Django%20REST%20Framework-A30000?style=flat-square"/>
-<img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white"/>
-<img src="https://img.shields.io/badge/Django%20Channels-092E20?style=flat-square"/>
-<img src="https://img.shields.io/badge/HTMX-3366CC?style=flat-square&logo=htmx&logoColor=white"/>
-</p>
+**Backend & APIs**
 
-Database & Infrastructure
+<img src="https://skillicons.dev/icons?i=python,django,redis,postgres,mysql&theme=dark" alt="Python, Django, Redis, PostgreSQL and MySQL" />
 
-<p>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
-</p>
+<br />
 
-APIs, Integration & Messaging
+![Django REST Framework](https://img.shields.io/badge/DRF-163642?style=flat-square&logo=django&logoColor=A7F3D0)
+![Celery](https://img.shields.io/badge/Celery-163642?style=flat-square&logo=celery&logoColor=A7F3D0)
+![Channels](https://img.shields.io/badge/Django_Channels-163642?style=flat-square&logo=django&logoColor=A7F3D0)
+![REST](https://img.shields.io/badge/REST_APIs-163642?style=flat-square)
+![WebSocket](https://img.shields.io/badge/WebSocket-163642?style=flat-square)
+![Kong](https://img.shields.io/badge/Kong-163642?style=flat-square&logo=kong&logoColor=A7F3D0)
 
-<p>
-<img src="https://img.shields.io/badge/REST-005571?style=flat-square"/>
-<img src="https://img.shields.io/badge/SOAP-6A1B9A?style=flat-square"/>
-<img src="https://img.shields.io/badge/Kong-003459?style=flat-square&logo=kong&logoColor=white"/>
-<img src="https://img.shields.io/badge/WebSocket-010101?style=flat-square"/>
-<img src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white"/>
-<img src="https://img.shields.io/badge/Web3.py-F16822?style=flat-square"/>
-<img src="https://img.shields.io/badge/MinIO%20%2F%20S3-C72E49?style=flat-square&logo=minio&logoColor=white"/>
-</p>
+**Frontend & full-stack**
 
-Engineering Tools
+<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,htmx,alpinejs&theme=dark" alt="HTML, CSS, JavaScript, Bootstrap, HTMX and Alpine.js" />
 
-<p>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
-<img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white"/>
-<img src="https://img.shields.io/badge/Ruff-D7FF64?style=flat-square&logo=ruff&logoColor=111111"/>
-<img src="https://img.shields.io/badge/Black-000000?style=flat-square"/>
-<img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white"/>
-</p>
+**Infrastructure & developer tooling**
 
-💼 تجربه حرفه‌ای
+<img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,linux,nginx,vscode&theme=dark" alt="Docker, Git, GitHub, GitHub Actions, Linux, Nginx and VS Code" />
 
-سمت
+<br />
 
-شرکت / حوزه
+![pytest](https://img.shields.io/badge/pytest-163642?style=flat-square&logo=pytest&logoColor=A7F3D0)
+![Ruff](https://img.shields.io/badge/Ruff-163642?style=flat-square&logo=ruff&logoColor=A7F3D0)
+![MinIO](https://img.shields.io/badge/MinIO%2FS3-163642?style=flat-square&logo=minio&logoColor=A7F3D0)
+![Jira](https://img.shields.io/badge/Jira-163642?style=flat-square&logo=jira&logoColor=A7F3D0)
 
-بازه
+</div>
 
-تمرکز فنی
+## Professional journey
 
-Backend Developer
+| Period (Solar Hijri) | Organization | Role & focus |
+| :--- | :--- | :--- |
+| **1404 — Present** | **Hafez Insurance / Bimtec** | Backend Developer · Insurance workflows, B2B APIs & partner integrations |
+| 1402 — 1403 | Madyar Mehr Mana | Backend Developer · Commerce, education platforms, payments & user management |
+| 1401 — 1402 | Jahan Betab Iris | Django Backend Developer · Web3, Celery & real-time integrations |
+| 1400 — 1401 | Pars Data | Python Developer · Backend and financial / wallet services |
 
-بیمه حافظ / Bimtec
+**Education:** B.Sc. in Computer Engineering · مرکز آموزش عالی علرا · 1394–1398
 
-۱۴۰۴ – اکنون
+## Selected work
 
-Django/DRF، Auth، OTP/JWT، Partner API، Fanavaran/Kong، Celery، Agent Console
-
-Backend Developer
-
-مادیار مهر مانا
-
-۱۴۰۲ – ۱۴۰۳
-
-سامانه‌های فروشگاهی و آموزشی، Order، Payment، User Management
-
-Backend Developer (Django)
-
-جهان بتاب آیریس
-
-۱۴۰۱ – ۱۴۰۲
-
-Web3، Blockchain Integration، WebSocket، Celery
-
-Python Developer
-
-پارس دیتا
-
-۱۴۰۰ – ۱۴۰۱
-
-Backend و سرویس‌های مالی / کیف پول
-
-🏆 تجربه شاخص — Bimtec / Hafez Insurance
-
-پروژه سازمانی و خصوصی — کد آن عمومی نیست.
-
-روی پلتفرم بیمه آنلاین Bimtec در چند بخش اصلی backend نقش مستقیم داشته‌ام.
-
-🔐 Authentication & Identity
-
-طراحی و refactor سیستم OTP
-
-چند provider برای ارسال OTP
-
-JWT و login flow
-
-retry / cooldown / rate limiting
-
-integration با سرویس‌های احراز هویت و استعلام
-
-🔌 Vendor Integration
-
-ارتباط با Fanavaran و سرویس‌های خارجی
-
-مدیریت چند credential profile
-
-token refresh
-
-retry روی خطاهای authentication
-
-structured logging برای external serviceها
-
-normalization پاسخ providerها
-
-🤝 Partner B2B API
-
-API اختصاصی برای Partnerها
-
-Kong JWT
-
-credential provisioning / rotation
-
-data isolation بین Partnerها
-
-structured error contract
-
-async issuance
-
-202 Accepted
-
-polling flow
-
-API testing
-
-⚡ Async Insurance Issuance
-
-Client / Partner
-      │
-      ▼
-Order Created
-      │
-      ▼
-Issuance Requested
-      │
-      ▼
-Celery Worker
-      │
-      ▼
-Vendor / Insurance API
-      │
- ┌────┼───────────┐
- ▼    ▼           ▼
-Retry Pending    Failed
-      │
-      ▼
-    Issued
-      │
-      ▼
-Policy Storage / Callback
-
-در این flow با موضوعاتی مثل retry، timeout، duplicate execution، polling و recovery
-سروکار داشته‌ام.
-
-🧩 Agent Console
-
-refactor ساختار Console
-
-plugin registry
-
-capability-based actions
-
-پشتیبانی از خطوط مختلف بیمه‌ای
-
-dashboard و order / assessment management
-
-Contribution: بیش از 770 commit در این پروژه.
-
-🚀 پروژه‌های منتخب از GitHub
-
-🏨 Accommodation Booking Platform
-
-Private Repository
-
-Django PostgreSQL Service Layer Payment Concurrency
-
-یکی از پروژه‌هایی که در آن تمرکز زیادی روی consistency و concurrency داشته‌ام.
-
-نکات مهم
-
-booking lifecycle با Service Layer
-
-temporary inventory hold
-
-جلوگیری از overselling
-
-استفاده از select_for_update
-
-payment idempotency key
-
-payment transaction history
-
-voucher generation
-
-query optimization
-
-@transaction.atomic
-def mark_booking_paid(...):
-    booking = Booking.objects.select_for_update().get(pk=booking.pk)
-    ...
-
-در Availability هم row lock برای جلوگیری از رزرو هم‌زمان آخرین ظرفیت استفاده شده است.
-
-🏢 Real Estate CRM
-
-Private Repository
-
-Django PostgreSQL Redis Celery Docker CI
-
-معماری پروژه به‌صورت modular طراحی شده است:
-
-accounts
-properties
-leads
-matching
-negotiations
-deals
-visits
-notifications
-audit
-reports
-
-ویژگی‌های فنی
-
-OTP service با cooldown و max attempts
-
-Property / Lead lifecycle
-
-Negotiation و Deal workflow
-
-rule-based property matching
-
-Audit Log
-
-Celery tasks
-
-Docker
-
-GitHub Actions
-
-Ruff / Black / pytest / coverage
-
-🏋️ Sports Commerce Platform
-
-Private Repository
-
-Django 6 PostgreSQL Redis Celery Docker HTMX
-
-Domainهای اصلی:
-
-Catalog
-Products
-Cart
-Inventory
-Orders
-Payments
-Pricing
-Promotions
-Recommendations
-Profiles
-
-نکات مهم
-
-Order Service
-
-Inventory Reservation
-
-Inventory Transaction Log
-
-Payment Provider abstraction
-
-Zarinpal Provider
-
-Recommendation Engine
-
-pytest / Ruff / Black / pre-commit
-
-نمونه abstraction در payment:
-
-class PaymentProviderBase:
-    def create_payment(...): ...
-    def verify_payment(...): ...
-    def refund_payment(...): ...
-
-🛍 Reihanly Shop
-
-Production E-commerce
-
-🌐 reihanly.shop
-
-پلتفرم فروشگاهی production با ماژول‌های:
-
-Product / Category
-
-Cart / Order
-
-Payment
-
-Affiliate
-
-Cashback
-
-Marketing
-
-Blog
-
-Bale Bot
-
-SEO
-
-تجربه‌های فنی مهم
-
-Zarinpal payment
-
-atomic payment verification
-
-row locking
-
-Redis
-
-affiliate system
-
-cashback
-
-order lifecycle
-
-automation روی پیام‌رسان بله
-
-🤖 Sepehradai — Messenger Commerce
-
-Public Repository
-
-🔗 github.com/cloner7575/sepehradai
-
-پلتفرم فروش و automation روی پیام‌رسان بله.
-
-بخش‌های مهم
-
-Flow Engine
-
-Interactive Flow
-
-Audience
-
-Campaign Runner
-
-Catalog
-
-Checkout
-
-Payment
-
-Channel Membership
-
-Subscription
-
-Celery Tasks
-
-Mini App APIs
-
-balebot/services/
-├── audience.py
-├── bale_api.py
-├── bale_payment.py
-├── campaign_runner.py
-├── campaign_send.py
-├── checkout_form.py
-├── discount.py
-├── flow_engine.py
-└── flow_interactive.py
-
-💻 Radmehr Digital Commerce
-
-در خانواده پروژه‌های Radmehr روی بخش‌هایی مثل این‌ها کار کرده‌ام:
-
-Order Management
-
-Inventory
-
-Partner Wallet
-
-Invoice
-
-Transactions
-
-Installment
-
-Credit
-
-Zarinpal
-
-Admin APIs
-
-این پروژه‌ها تجربه خوبی در هماهنگ نگه‌داشتن Order / Payment / Wallet / Inventory
-به من داده‌اند.
-
-🧪 پروژه‌های فنی دیگر
-
-پروژه / حوزه
-
-چیزی که در آن پیاده‌سازی کرده‌ام
-
-Chatroom
-
-Django Channels، AsyncWebsocketConsumer، Direct Message، Authenticated WebSocket
-
-Web3 Backend
-
-MetaMask Signature، Web3.py، NFT/Land API، Blockchain Transactions
-
-MQTT Monitoring
-
-MQTT ingestion، Device Monitoring، FFT/RMS، Docker
-
-AI Telegram Bot
-
-Webhook، Prompt Flow، User Balance، Usage Tracking، Image Generation
-
-Content AI
-
-DRF APIs، Video/Content Processing، Docker، FFmpeg
-
-Loan Systems
-
-Loan Plans، Repayment، Wallet، Credit Score، Payment
-
-Jira Task Manager
-
-Jira Integration، Task Scheduler، Work Plan، Task Queue
-
-Scrapers / Automation
-
-Google Maps / GSM data extraction و automation scripts
-
-🔗 Repositoryهای عمومی پیشنهادی برای بررسی
+Real products, different domains — one engineering mindset.
 
 <table>
 <tr>
-<td>
+<td width="50%" valign="top">
 
-🤖 Sepehradai
+### Bimtec · InsurTech
 
-Messenger Commerce / Bale Automation
+![Private work](https://img.shields.io/badge/Enterprise-Private-475569?style=flat-square)
+![Django](https://img.shields.io/badge/Django-163642?style=flat-square&logo=django&logoColor=A7F3D0)
 
-مشاهده Repository
+Insurance workflows, partner APIs, identity verification, asynchronous issuance and vendor integration.
 
-</td>
-<td>
-
-💬 Chatroom
-
-Django Channels / WebSocket
-
-مشاهده Repository
+**Focus:** API reliability, retry/failure handling, secure authentication and workflow orchestration.
 
 </td>
-</tr>
+<td width="50%" valign="top">
 
-<tr>
-<td>
+### Commerce & payments
 
-🛒 Product Task
+![Production work](https://img.shields.io/badge/Production-E--commerce-475569?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-163642?style=flat-square&logo=postgresql&logoColor=A7F3D0)
 
-DRF / Nested Product API
+E-commerce platforms including [Reihanly](https://reihanly.shop) and digital commerce systems.
 
-مشاهده Repository
-
-</td>
-<td>
-
-🎓 Video Shop
-
-Django Educational Platform
-
-مشاهده Repository
+**Focus:** cart/order lifecycle, inventory consistency, payment verification, wallets and automation.
 
 </td>
 </tr>
-
 <tr>
-<td>
+<td width="50%" valign="top">
 
-📝 Blog
+### Accommodation & CRM
 
-Django Content Platform
+![Private work](https://img.shields.io/badge/Case_Study-Private-475569?style=flat-square)
+![Celery](https://img.shields.io/badge/Celery-163642?style=flat-square&logo=celery&logoColor=A7F3D0)
 
-مشاهده Repository
+Booking and real estate CRM platforms with lifecycle-based domain services and operational workflows.
+
+**Focus:** concurrency, temporary inventory holds, matching, state management and auditability.
 
 </td>
-<td>
+<td width="50%" valign="top">
 
-👨‍💻 GitHub Profile
+### Dev2Dev & AI exploration
 
-سایر پروژه‌ها و فعالیت‌ها
+![Project](https://img.shields.io/badge/Product_Development-163642?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-163642?style=flat-square&logo=docker&logoColor=A7F3D0)
 
-مشاهده پروفایل
+[Dev2Dev](https://dev2dev.ir) — a Persian development-services and portfolio platform built with Django, HTMX and PostgreSQL. Also exploring AI content detection and provider integrations.
+
+**Focus:** full-stack delivery, automation and AI-enabled tools.
 
 </td>
 </tr>
 </table>
 
-بسیاری از پروژه‌های production من private یا سازمانی هستند؛
-بنابراین Repository عمومی ندارند، ولی تجربه‌ها و تصمیم‌های مهندسی مهم آن‌ها در این README توضیح داده شده است.
+> Some of my most substantial projects are private or enterprise-owned. The case studies highlight areas of engineering experience rather than exposing source code or internal implementation details.
 
-🧭 رویکرد من در Backend Engineering
+## Featured public repositories
 
-وقتی یک feature backend می‌سازم، فقط به این فکر نمی‌کنم که endpoint جواب 200 بدهد.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-معمولاً این سؤال‌ها برایم مهم‌اند:
+### [Django Base Project](https://github.com/cloner7575/Django_Base_Project)
 
-اگر request دوبار ارسال شود چه می‌شود؟
-اگر callback دوبار برسد چه می‌شود؟
-اگر Celery worker وسط task crash کند چه می‌شود؟
-اگر Provider خارجی timeout بدهد چه می‌شود؟
-اگر دو User هم‌زمان یک Resource محدود را بخواهند چه می‌شود؟
-اگر DB transaction rollback شود چه می‌شود؟
-برای debug کردن production چه چیزی باید log شود؟
+A reusable Django product starter with environment-based settings, DRF, authentication, accessible HTMX templates, health checks and CI.
 
-برای همین در پروژه‌هایم روی این موارد حساس هستم:
+![Stack](https://img.shields.io/badge/Django%20%7C%20DRF%20%7C%20HTMX-163642?style=flat-square)
 
-Idempotency
+[Explore repository →](https://github.com/cloner7575/Django_Base_Project)
 
-Atomic Operations
+</td>
+<td width="50%" valign="top">
 
-Row Locking
+### [Tablo](https://github.com/cloner7575/tablo)
 
-Retry Strategy
+Lead-generation marketplace for signage services, with request/quote workflows, vendor onboarding, OTP and admin tools.
 
-State Transition
+![Stack](https://img.shields.io/badge/Django%20%7C%20PostgreSQL%20%7C%20Redis-163642?style=flat-square)
 
-Auditability
+[Explore repository →](https://github.com/cloner7575/tablo)
 
-Failure Handling
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-Observability
+### [Chatroom](https://github.com/cloner7575/chatroom)
 
-Clear API Contract
+Real-time Persian chat application: user authentication, rooms, direct messages and WebSocket communication.
 
-📚 چیزهایی که الان عمیق‌تر دنبال می‌کنم
+![Stack](https://img.shields.io/badge/DRF%20%7C%20Channels%20%7C%20WebSocket-163642?style=flat-square)
 
-PostgreSQL Performance
-        ↓
-Distributed Systems
-        ↓
-Advanced Testing
-        ↓
-Observability
-        ↓
-API Security
-        ↓
-System Design
+[Explore repository →](https://github.com/cloner7575/chatroom)
 
-PostgreSQL Query Planner
+</td>
+<td width="50%" valign="top">
 
-EXPLAIN ANALYZE
+### [Product Task](https://github.com/cloner7575/product_task)
 
-Index Design
+A Django REST Framework project focused on product APIs and nested representations.
 
-MVCC
+![Stack](https://img.shields.io/badge/Python%20%7C%20Django%20%7C%20REST-163642?style=flat-square)
 
-Isolation Levels
+[Explore repository →](https://github.com/cloner7575/product_task)
 
-Deadlocks
-
-Idempotent Tasks
-
-Retry / Backoff / Jitter
-
-Outbox Pattern
-
-Contract Testing
-
-Failure Testing
-
-OpenTelemetry
-
-Metrics / Tracing
-
-OWASP API Security
-
-ADR / RFC
-
-System Design
-
-🎓 تحصیلات
-
-کارشناسی مهندسی کامپیوتر
-مرکز آموزش عالی علرا
-۱۳۹۴ – ۱۳۹۸
-
-📊 GitHub Stats
+</td>
+</tr>
+</table>
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=cloner7575&show_icons=true&hide_border=true&theme=tokyonight&locale=en" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cloner7575&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=cloner7575&theme=tokyonight&hide_border=true" />
+[![More repositories](https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-0B1926?style=for-the-badge&logo=github&logoColor=A7F3D0)](https://github.com/cloner7575?tab=repositories)
 
 </div>
 
-📫 ارتباط با من
+<details>
+<summary><strong>More project domains & technical experiments</strong></summary>
+
+- Messenger commerce and automation — catalog, checkout, campaigns, flow engines and subscriptions.
+- Web3 backend — signature-based authentication, blockchain integrations and transactions.
+- Financial and loan systems — wallet, installment, credit and repayment workflows.
+- AI-powered bots and content processing — prompt flows, image generation, webhook integrations.
+- MQTT monitoring, scheduling, and data extraction.
+
+</details>
+
+## GitHub activity
 
 <div align="center">
 
-📧 Email: mrzjkb1375@gmail.com
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=cloner7575&show_icons=true&hide_border=true&bg_color=0B1926&title_color=A7F3D0&icon_color=67E8F9&text_color=D1E1E9&rank_icon=github&hide=issues" alt="GitHub statistics" />
+<img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cloner7575&layout=compact&langs_count=6&hide_border=true&bg_color=0B1926&title_color=A7F3D0&text_color=D1E1E9" alt="Most used GitHub languages" />
 
-🌐 Portfolio: zarepy.ir
+<br />
 
-🐙 GitHub: github.com/cloner7575
+<img src="https://streak-stats.demolab.com?user=cloner7575&theme=dark&hide_border=true&background=0B1926&ring=A7F3D0&fire=67E8F9&currStreakLabel=A7F3D0&sideLabels=D1E1E9&dates=91AAB8" width="85%" alt="GitHub contribution streak" />
+
+[![Contribution activity](https://img.shields.io/badge/View_GitHub_Contribution_Activity-163642?style=flat-square&logo=github&logoColor=A7F3D0)](https://github.com/cloner7575)
 
 </div>
 
+*Public GitHub activity is only part of my work; much of my professional development happens in private repositories.*
+
+## What I'm exploring now
+
+- Advanced PostgreSQL: query planning, indexing, isolation and concurrency.
+- Distributed systems: idempotent jobs, retry strategies and resilient service boundaries.
+- Observability, contract testing, API security and system design.
+- Full-stack development through the Quera bootcamp and personal projects.
+- Practical AI integrations, agent workflows and provider-agnostic APIs.
+
+---
+
 <div align="center">
 
-Build reliable systems, not just working endpoints.
+### Let's build systems that work when things go wrong.
 
-اگر یکی از پروژه‌ها برایت جالب بود، خوشحال می‌شوم ⭐ بدی یا درباره معماری و پیاده‌سازی آن صحبت کنیم.
+**Open to technical conversations, collaboration and knowledge sharing.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer" width="100%" />
+[Portfolio](https://zarepy.ir) · [Dev2Dev](https://dev2dev.ir) · [Email](mailto:mrzjkb1375@gmail.com) · [GitHub](https://github.com/cloner7575)
+
+<sub>Designed around reliability. Built with curiosity.</sub>
 
 </div>
