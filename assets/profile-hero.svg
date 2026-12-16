@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title description">
+  <title id="title">Mohammad Reza Zare — Backend Engineer</title>
+  <desc id="description">A dark navy editorial banner with mint-green typography and a reliability-oriented service architecture.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#08111F"/><stop offset="1" stop-color="#102B38"/></linearGradient>
+    <linearGradient id="surface" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#142C3B"/><stop offset="1" stop-color="#0B1C2A"/></linearGradient>
+    <linearGradient id="accent"><stop stop-color="#A7F3D0"/><stop offset="1" stop-color="#67E8F9"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#36BCA7" stop-opacity=".18"/><stop offset="1" stop-color="#36BCA7" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="27" height="27" patternUnits="userSpaceOnUse"><path d="M27 0H0V27" fill="none" stroke="#7195A6" stroke-opacity=".09"/></pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="1198" height="338" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <rect x="0" y="0" width="1200" height="340" fill="url(#grid)"/>
+    <ellipse cx="1018" cy="145" rx="330" ry="240" fill="url(#glow)"/>
+    <rect x="38" y="36" rx="8" width="48" height="48" fill="#133941" stroke="#37635F"/>
+    <path d="M49 51l10 9-10 9M65 70h10" stroke="#A7F3D0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <text x="100" y="57" fill="#A7F3D0" font-family="DejaVu Sans Mono,monospace" font-size="12" font-weight="700" letter-spacing="2">CLONER7575</text>
+    <text x="100" y="75" fill="#91AAB8" font-family="DejaVu Sans Mono,monospace" font-size="10" letter-spacing="1">BACKEND ENGINEERING</text>
+    <text x="39" y="141" fill="#F2F9F8" font-family="DejaVu Sans,Arial,sans-serif" font-size="52" font-weight="700" letter-spacing="-2">Mohammad</text>
+    <text x="39" y="197" fill="url(#accent)" font-family="DejaVu Sans,Arial,sans-serif" font-size="52" font-weight="700" letter-spacing="-2">Reza Zare.</text>
+    <text x="42" y="235" fill="#D1E1E9" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400">Designing reliable systems, beyond the happy path.</text>
+    <path d="M42 260h565" stroke="#294451"/>
+    <text x="42" y="289" fill="#A7F3D0" font-family="DejaVu Sans Mono,monospace" font-size="12" font-weight="700">PYTHON</text>
+    <circle cx="113" cy="284" r="2" fill="#527881"/>
+    <text x="126" y="289" fill="#A7F3D0" font-family="DejaVu Sans Mono,monospace" font-size="12" font-weight="700">DJANGO</text>
+    <circle cx="195" cy="284" r="2" fill="#527881"/>
+    <text x="208" y="289" fill="#A7F3D0" font-family="DejaVu Sans Mono,monospace" font-size="12" font-weight="700">SYSTEM DESIGN</text>
+    <circle cx="331" cy="284" r="2" fill="#527881"/>
+    <text x="343" y="289" fill="#A7F3D0" font-family="DejaVu Sans Mono,monospace" font-size="12" font-weight="700">AI INTEGRATION</text>
+    <g transform="translate(665 35)">
+      <rect width="495" height="270" rx="17" fill="#091824" fill-opacity=".92" stroke="#2B4C58"/>
+      <circle cx="20" cy="20" r="4" fill="#F9A8A8"/><circle cx="34" cy="20" r="4" fill="#FDE68A"/><circle cx="48" cy="20" r="4" fill="#A7F3D0"/>
+      <text x="72" y="24" fill="#7998AB" font-family="DejaVu Sans Mono,monospace" font-size="11">request_lifecycle.py</text>
+      <path d="M0 39H495" stroke="#294451"/>
+      <g font-family="DejaVu Sans Mono,monospace" font-size="12">
+        <text x="22" y="63" fill="#7595A6">01</text>
+        <text x="52" y="63" fill="#67E8F9">class</text><text x="100" y="63" fill="#F0F9FA">ReliableBackend:</text>
+        <text x="22" y="83" fill="#7595A6">02</text>
+        <text x="69" y="83" fill="#67E8F9">def</text><text x="100" y="83" fill="#A7F3D0">handle</text><text x="149" y="83" fill="#DDECEB">(self, request):</text>
+      </g>
+      <g transform="translate(21 105)">
+        <path d="M105 23H125M245 23H265M340 47V67H106V81M340 67H340V81" stroke="#6595A4" stroke-width="1.7" fill="none" stroke-linecap="round"/>
+        <g fill="#A7F3D0"><path d="M121 19l7 4-7 4z"/><path d="M261 19l7 4-7 4z"/><path d="M102 77l4 7 4-7z"/><path d="M336 77l4 7 4-7z"/></g>
+        <g font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="700" text-anchor="middle">
+          <g><rect width="105" height="47" rx="8" fill="url(#surface)" stroke="#486A75"/><text x="52.5" y="20" fill="#F2F9F8">API</text><text x="52.5" y="34" fill="#9AB9C4" font-size="9" font-weight="400">validate</text></g>
+          <g transform="translate(128)"><rect width="117" height="47" rx="8" fill="#15373B" stroke="#64C1AE"/><text x="58.5" y="20" fill="#A7F3D0">SERVICE</text><text x="58.5" y="34" fill="#9AB9C4" font-size="9" font-weight="400">orchestrate</text></g>
+          <g transform="translate(268)"><rect width="179" height="47" rx="8" fill="url(#surface)" stroke="#486A75"/><text x="89.5" y="20" fill="#F2F9F8">TRANSACTION</text><text x="89.5" y="34" fill="#9AB9C4" font-size="9" font-weight="400">protect consistency</text></g>
+          <g transform="translate(15 83)"><rect width="181" height="40" rx="8" fill="#102B35" stroke="#386575"/><text x="90.5" y="17" fill="#67E8F9">DATA</text><text x="90.5" y="30" fill="#9AB9C4" font-size="9" font-weight="400">PostgreSQL / Redis</text></g>
+          <g transform="translate(248 83)"><rect width="181" height="40" rx="8" fill="#102B35" stroke="#386575"/><text x="90.5" y="17" fill="#67E8F9">ASYNC</text><text x="90.5" y="30" fill="#9AB9C4" font-size="9" font-weight="400">Celery / integrations</text></g>
+        </g>
+      </g>
+      <circle cx="27" cy="251" r="4" fill="#A7F3D0"/><text x="39" y="255" fill="#A7F3D0" font-family="DejaVu Sans Mono,monospace" font-size="10">FAILURE-AWARE • API-FIRST</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1198" height="338" rx="22" fill="none" stroke="#33535F" stroke-width="2"/>
+</svg>
