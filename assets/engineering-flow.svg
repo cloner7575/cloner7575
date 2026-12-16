@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="264" viewBox="0 0 1200 264" role="img" aria-labelledby="title desc">
+  <title id="title">How I design reliable backends</title>
+  <desc id="desc">An illustrative architecture: API validates requests, service layer applies business rules, transactional data records state, async worker integrates with external providers, and all layers feed operational visibility.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0A1522"/><stop offset="1" stop-color="#102B38"/></linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#789CA5" opacity=".14"/></pattern>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7z" fill="#8DCABF"/></marker>
+  </defs>
+  <rect x="1" y="1" width="1198" height="262" rx="18" fill="url(#bg)" stroke="#33535F" stroke-width="2"/>
+  <rect x="2" y="2" width="1196" height="260" rx="17" fill="url(#dots)"/>
+  <text x="33" y="39" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="700" fill="#EDF7F7">Reliability is a design constraint.</text>
+  <g stroke="#8DCABF" stroke-width="1.7" fill="none" marker-end="url(#arrow)">
+    <path d="M224 97H260"/><path d="M454 97H490"/><path d="M684 97H720"/><path d="M914 97H950"/>
+  </g>
+  <g font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700">
+    <g transform="translate(32 58)"><rect width="192" height="78" rx="12" fill="#132B38" stroke="#466773"/><text x="15" y="25" fill="#67E8F9" font-size="11">01 / INGRESS</text><text x="15" y="47" fill="#F0F9FA">API contracts</text><text x="15" y="65" fill="#A1BBC7" font-size="11" font-weight="400">Auth · validate · throttle</text></g>
+    <g transform="translate(262 58)"><rect width="192" height="78" rx="12" fill="#14373A" stroke="#64C1AE"/><text x="15" y="25" fill="#A7F3D0" font-size="11">02 / DOMAIN</text><text x="15" y="47" fill="#F0F9FA">Service layer</text><text x="15" y="65" fill="#A1BBC7" font-size="11" font-weight="400">Rules · state transitions</text></g>
+    <g transform="translate(492 58)"><rect width="192" height="78" rx="12" fill="#132B38" stroke="#466773"/><text x="15" y="25" fill="#67E8F9" font-size="11">03 / CONSISTENCY</text><text x="15" y="47" fill="#F0F9FA">Persistent state</text><text x="15" y="65" fill="#A1BBC7" font-size="11" font-weight="400">Atomic · lock · commit</text></g>
+    <g transform="translate(722 58)"><rect width="192" height="78" rx="12" fill="#132B38" stroke="#466773"/><text x="15" y="25" fill="#67E8F9" font-size="11">04 / EXECUTION</text><text x="15" y="47" fill="#F0F9FA">Async work</text><text x="15" y="65" fill="#A1BBC7" font-size="11" font-weight="400">Queue · retry · recover</text></g>
+    <g transform="translate(952 58)"><rect width="216" height="78" rx="12" fill="#132B38" stroke="#466773"/><text x="15" y="25" fill="#67E8F9" font-size="11">05 / BOUNDARY</text><text x="15" y="47" fill="#F0F9FA">External systems</text><text x="15" y="65" fill="#A1BBC7" font-size="11" font-weight="400">Provider · normalize · verify</text></g>
+  </g>
+  <g fill="none" stroke="#668A96" stroke-width="1.3" stroke-dasharray="3 4">
+    <path d="M128 136V165"/><path d="M358 136V165"/><path d="M588 136V165"/><path d="M818 136V165"/><path d="M1060 136V165"/>
+  </g>
+  <g transform="translate(32 165)">
+    <rect width="1136" height="39" rx="8" fill="#173B3D" stroke="#64C1AE"/>
+    <text x="18" y="25" fill="#A7F3D0" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="700">Operational visibility</text>
+    <text x="1118" y="25" text-anchor="end" fill="#C5E8E3" font-family="DejaVu Sans,Arial,sans-serif" font-size="13">Structured logs  ·  tests  ·  audit trails  ·  health checks</text>
+  </g>
+  <text x="33" y="238" fill="#A0BBC7" font-family="DejaVu Sans Mono,monospace" font-size="12">Illustrative architecture — patterns are adapted to each product and failure mode.</text>
+</svg>
